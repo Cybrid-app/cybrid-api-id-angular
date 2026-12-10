@@ -2,7 +2,6 @@ export * from './accessToken';
 export * from './accessTokenList';
 export * from './application';
 export * from './applicationList';
-export * from './applicationWithSecretAllOf';
 export * from './applicationWithSecret';
 export * from './authorization';
 export * from './authorizationList';
