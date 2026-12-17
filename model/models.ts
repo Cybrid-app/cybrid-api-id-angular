@@ -6,6 +6,7 @@ export * from './applicationWithSecret';
 export * from './authorization';
 export * from './authorizationList';
 export * from './customerToken';
+export * from './errorResponseDetails';
 export * from './errorResponse';
 export * from './patchApplication';
 export * from './patchAuthorization';
